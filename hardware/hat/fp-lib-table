@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "smart_mirror") (type "KiCad") (uri "${KIPRJMOD}/smart_mirror.pretty") (options "") (descr ""))
+)

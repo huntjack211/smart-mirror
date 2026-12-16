@@ -1,0 +1,86 @@
+ERC report (2026-12-09T18:55:38, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(650 mils, 3000 mils): Symbol #PWR01 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(1650 mils, 4350 mils): Symbol #PWR05 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2450 mils, 2700 mils): Symbol U1 Pin 2 [VIN, Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(2450 mils, 4350 mils): Symbol #PWR09 Pin 1 [Power input, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 4800 mils): Label 'GPIO4/GPCLK0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 5400 mils): Label 'GPIO10/SPI0.MOSI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 5500 mils): Label 'GPIO9/SPI0.MISO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 5600 mils): Label 'GPIO11/SPI0.SCLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 5900 mils): Label 'GPIO5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 6000 mils): Label 'GPIO6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 6100 mils): Label 'GPIO13/PWM1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 6200 mils): Label 'GPIO19/PCM.FS'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(700 mils, 6300 mils): Label 'GPIO26'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 4800 mils): Label 'GPIO14/TXD0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 4900 mils): Label 'GPIO15/RXD0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5000 mils): Label 'GPIO18/PCM.CLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5200 mils): Label 'GPIO23'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5300 mils): Label 'GPIO24'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5500 mils): Label 'GPIO25'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5600 mils): Label 'GPIO8/SPI0.CE0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 5700 mils): Label 'GPIO7/SPI0.CE1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 6000 mils): Label 'GPIO12/PWM0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 6200 mils): Label 'GPIO16'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 6300 mils): Label 'GPIO20/PCM.DIN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(3400 mils, 6400 mils): Label 'GPIO21/PCM.DOUT'
+
+ ** ERC messages: 25  Errors 4  Warnings 21
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - Assigned footprint doesn't match footprint filters

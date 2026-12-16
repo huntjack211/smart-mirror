@@ -1,0 +1,11 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100nF,C_0603_1608Metric,183.0,-57.5,270.0,bottom
+C2,1uF,C_0603_1608Metric,192.0,-63.0,90.0,bottom
+J1,Conn_01x05,JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,197.025,-60.0,90.0,bottom
+R1,10k,R_0603_1608Metric,184.175,-61.5,0.0,bottom
+R2,4.7k,R_0603_1608Metric,171.5,-59.0,0.0,bottom
+R3,4.7k,R_0603_1608Metric,171.325,-60.5,0.0,bottom
+R4,4.7k,R_0603_1608Metric,171.325,-62.0,0.0,bottom
+R5,4.7k,R_0603_1608Metric,171.5,-63.5,0.0,bottom
+R6,4.7k,R_0603_1608Metric,171.5,-65.0,0.0,bottom
+U1,AT42QT1070-SSU,SOIC-14_3.9x8.7mm_P1.27mm,178.475,-61.46,270.0,bottom

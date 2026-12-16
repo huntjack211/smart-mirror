@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SmartMirror_TouchBar") (type "KiCad") (uri "${KIPRJMOD}/SmartMirror_TouchBar.pretty") (options "") (descr ""))
+)

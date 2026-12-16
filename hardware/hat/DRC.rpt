@@ -1,0 +1,59 @@
+** Drc report for SmartMirror.kicad_pcb **
+** Created on 2026-12-14T02:50:41 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 3 DRC violations **
+[footprint_type_mismatch]: Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')
+    Local override; error
+    @(138.7000 mm, 67.4500 mm): Footprint U1
+[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2000 mm; actual 0.1768 mm) (F.Cu)
+    Rule: board setup constraints; warning
+    @(154.4000 mm, 94.2000 mm): Pad 6 [/SCL] of U3 on F.Cu
+    @(154.2000 mm, 94.2000 mm): Track [/SCL] on F.Cu, length 0.2000 mm
+[lib_footprint_mismatch]: Footprint 'PinSocket_2x20_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
+    Local override; warning
+    @(108.3700 mm, 48.7700 mm): Footprint J2
+
+** Found 0 unconnected pads **
+
+** Found 10 Footprint errors **
+[footprint_symbol_mismatch]: Value (R3) doesn't match symbol value (24.3k 1%)
+    Local override; warning
+    @(140.7000 mm, 72.3250 mm): Footprint R3
+[footprint_symbol_field_mismatch]: Field 'LCSC' differs (PCB: 'C21190', Schematic: 'C23140')
+    Local override; warning
+    @(150.5000 mm, 51.5000 mm): Footprint R14
+[footprint_symbol_field_mismatch]: Field 'LCSC' differs (PCB: 'C21190', Schematic: 'C25804')
+    Local override; warning
+    @(115.5000 mm, 92.0000 mm): Footprint R15
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(138.0000 mm, 78.5000 mm): Footprint TP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(144.0000 mm, 78.0000 mm): Footprint TP2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(151.5000 mm, 89.0000 mm): Footprint TP3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(148.5000 mm, 91.5000 mm): Footprint TP4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(159.5000 mm, 80.0000 mm): Footprint TP5
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(159.5000 mm, 84.0000 mm): Footprint TP6
+[footprint_symbol_mismatch]: Value (U1) doesn't match symbol value (LMR33640ADDAR)
+    Local override; warning
+    @(138.7000 mm, 67.4500 mm): Footprint U1
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+
+** End of Report **
