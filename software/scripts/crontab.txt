@@ -1,0 +1,3 @@
+0 23 * * * /home/huntjack211/screen.sh off
+0 6 * * * /home/huntjack211/screen.sh on
+@reboot sleep 30 && /home/huntjack211/screen.sh on && /usr/local/bin/pm2 restart MagicMirror
