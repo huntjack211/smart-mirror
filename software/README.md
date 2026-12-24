@@ -18,3 +18,5 @@ Runs on a Raspberry Pi 5 (1 GB), Raspberry Pi OS 64-bit, MagicMirror² managed b
 
 ## Coming next (needs the HAT)
 Wake-word voice assistant, touch pad (TTP223 on GPIO23), auto-dimming (OPT3001), indoor temperature and humidity (HDC2080).
+| `scripts/touch.sh` | Touch pad (TTP223 on GPIO23): tap to turn the screen off and on |
+| `scripts/touch.service` | Starts the touch pad script at boot |
