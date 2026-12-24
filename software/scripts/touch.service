@@ -1,0 +1,11 @@
+[Unit]
+Description=Mirror touch pad
+After=multi-user.target
+
+[Service]
+User=huntjack211
+ExecStart=/home/huntjack211/touch.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
